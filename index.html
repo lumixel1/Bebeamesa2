@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bebê à Mesa — O método que transforma seu filho em um bebê que come feliz | De R$97 por R$17,90</title>
+<meta name="description" content="Método completo de alimentação para bebês de 1 a 2 anos. Receitas práticas, cardápio pronto e técnicas aprovadas por milhares de mães. De R$97 por apenas R$17,90 hoje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coral:#E8665B;
+  --coral-dark:#C94F45;
+  --rosa:#F2836B;
+  --lilas:#B55B8A;
+  --creme:#FFF7F2;
+  --creme2:#FFEDE4;
+  --texto:#3D2B2A;
+  --verde:#5E9B6A;
+  --amarelo:#F2B23D;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;color:var(--texto);background:var(--creme);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Baloo 2',cursive;line-height:1.25}
+img{max-width:100%;height:auto;display:block}
+.container{max-width:980px;margin:0 auto;padding:0 20px}
+
+/* Barra de urgência */
+.barra-urgencia{background:linear-gradient(90deg,#C94F45,#E8665B,#C94F45);background-size:200% 100%;animation:desliza 4s linear infinite;color:#fff;text-align:center;padding:10px 12px;font-weight:800;font-size:15px;letter-spacing:.3px;position:sticky;top:0;z-index:100}
+@keyframes desliza{0%{background-position:0 0}100%{background-position:200% 0}}
+.barra-urgencia span{background:rgba(255,255,255,.18);border-radius:20px;padding:2px 10px;margin:0 4px}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,var(--creme2) 0%,var(--creme) 100%);padding:44px 0 40px;text-align:center}
+.hero .selo{display:inline-block;background:#fff;color:var(--coral);font-weight:800;font-size:14px;border-radius:999px;padding:6px 18px;box-shadow:0 4px 14px rgba(232,102,91,.25);margin-bottom:18px}
+.hero h1{font-size:clamp(30px,5.5vw,46px);color:var(--texto);margin-bottom:16px}
+.hero h1 em{color:var(--coral);font-style:normal;background:linear-gradient(180deg,transparent 55%,#FFD9A8 55%)}
+.hero p.sub{font-size:clamp(17px,2.4vw,20px);max-width:720px;margin:0 auto 22px;color:#5a4645}
+.hero-img{border-radius:22px;box-shadow:0 18px 40px rgba(160,90,80,.18);max-width:760px;margin:0 auto 26px}
+
+/* Timer */
+.timer-box{background:#fff;border:3px dashed var(--coral);border-radius:18px;display:inline-block;padding:14px 22px;margin-bottom:20px;box-shadow:0 10px 30px rgba(232,102,91,.2)}
+.timer-label{font-weight:800;color:var(--coral);font-size:15px;margin-bottom:6px}
+.timer{display:flex;justify-content:center;gap:8px;align-items:stretch}
+.timer .bloco{background:var(--texto);color:#fff;border-radius:10px;padding:6px 12px;min-width:58px}
+.timer .num{font-family:'Baloo 2',cursive;font-size:28px;font-weight:800;line-height:1.1;display:block}
+.timer .rot{font-size:11px;text-transform:uppercase;letter-spacing:1px;opacity:.75}
+
+/* Botão CTA */
+.cta{display:block;max-width:560px;margin:10px auto;text-align:center;text-decoration:none;background:linear-gradient(180deg,#4CAF50 0%,#2E7D32 100%);color:#fff;font-family:'Baloo 2',cursive;font-weight:800;font-size:clamp(20px,3.4vw,26px);border-radius:14px;padding:18px 24px;box-shadow:0 8px 0 #1b4a1e,0 16px 30px rgba(46,125,50,.4);text-shadow:0 2px 4px rgba(0,0,0,.25);animation:pulso 1.8s ease-in-out infinite;transition:transform .15s}
+.cta:hover{transform:translateY(-2px) scale(1.02)}
+.cta small{display:block;font-family:'Nunito',sans-serif;font-weight:700;font-size:14px;opacity:.95;text-shadow:none}
+@keyframes pulso{0%,100%{box-shadow:0 8px 0 #1b4a1e,0 16px 30px rgba(46,125,50,.4)}50%{box-shadow:0 8px 0 #1b4a1e,0 16px 45px rgba(76,175,80,.75)}}
+.secure{font-size:13px;color:#7a6463;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:6px}
+
+/* Seções */
+section{padding:56px 0}
+.titulo{text-align:center;font-size:clamp(26px,4.5vw,38px);color:var(--texto);margin-bottom:12px}
+.titulo em{color:var(--coral);font-style:normal}
+.subtitulo{text-align:center;max-width:680px;margin:0 auto 38px;font-size:17px;color:#5a4645}
+
+/* Dor */
+.dor{background:#fff}
+.dor .card{background:var(--creme);border-left:6px solid var(--coral);border-radius:14px;padding:26px 30px;margin-bottom:20px;font-size:17px}
+.dor .card p+p{margin-top:12px}
+.dor img{border-radius:16px;box-shadow:0 12px 30px rgba(160,90,80,.15)}
+
+/* Solução */
+.solucao{background:linear-gradient(180deg,var(--creme) 0%,#FCE8DC 100%)}
+.itens{display:grid;gap:16px;margin-top:26px}
+.item{background:#fff;border-radius:16px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;box-shadow:0 6px 18px rgba(160,90,80,.08)}
+.check{background:var(--verde);color:#fff;min-width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+.item h4{font-size:18px;margin-bottom:4px;color:var(--texto)}
+.item p{font-size:15.5px;color:#5a4645}
+.mockup{max-width:420px;margin:36px auto 0;border-radius:20px;box-shadow:0 20px 50px rgba(181,91,138,.25)}
+
+/* Benefícios */
+.beneficios{background:#fff}
+.beneficios .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.b-card{background:var(--creme);border-radius:18px;padding:26px 22px;text-align:center;border:2px solid transparent;transition:.2s}
+.b-card:hover{border-color:var(--rosa);transform:translateY(-4px)}
+.b-card .ico{font-size:38px;margin-bottom:10px}
+.b-card h4{font-size:19px;color:var(--coral-dark);margin-bottom:6px}
+
+/* Prova social */
+.prova{background:var(--creme2)}
+.depo{background:#fff;border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 6px 18px rgba(160,90,80,.08);max-width:760px;margin-left:auto;margin-right:auto}
+.depo .estrelas{color:var(--amarelo);font-size:19px;margin-bottom:8px;letter-spacing:2px}
+.depo p{font-style:italic;font-size:16.5px;color:#4a3a39}
+.depo .nome{margin-top:12px;font-weight:800;color:var(--coral-dark);font-style:normal;font-size:15px}
+
+/* Bônus / Oferta */
+.oferta{background:linear-gradient(180deg,#FCE8DC 0%,var(--creme2) 100%)}
+.preco-box{background:#fff;border:3px solid var(--coral);border-radius:22px;max-width:620px;margin:0 auto;text-align:center;padding:34px 28px;box-shadow:0 20px 50px rgba(232,102,91,.25);position:relative}
+.de-vendor{font-size:18px;color:#999;text-decoration:line-through;font-weight:700}
+.preco-agora{font-family:'Baloo 2',cursive;font-size:clamp(52px,9vw,76px);font-weight:800;color:var(--coral);line-height:1}
+.preco-agora small{font-size:26px;vertical-align:top;margin-right:4px}
+.parcela{font-size:16px;font-weight:700;color:var(--texto);margin-top:8px}
+.bonus-tag{display:inline-block;background:var(--amarelo);color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:5px 16px;margin-bottom:14px}
+.valor-total{font-size:15px;color:#7a6463;margin:14px 0 4px}
+.valor-total b{color:var(--texto)}
+
+/* Garantia */
+.garantia{background:#fff;text-align:center}
+.garantia .selo{width:130px;height:130px;margin:0 auto 16px;background:var(--verde);color:#fff;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Baloo 2',cursive;box-shadow:0 10px 26px rgba(94,155,106,.35)}
+.garantia .selo span.n{font-size:40px;font-weight:800;line-height:1}
+.garantia p{max-width:640px;margin:0 auto;font-size:16.5px;color:#4a3a39}
+
+/* FAQ */
+.faq{background:var(--creme)}
+.faq .q{background:#fff;border-radius:14px;margin-bottom:12px;box-shadow:0 4px 14px rgba(160,90,80,.07)}
+.faq details{padding:18px 24px}
+.faq summary{font-family:'Baloo 2',cursive;font-size:18px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--texto)}
+.faq summary::after{content:"+";color:var(--coral);font-size:26px;font-weight:800;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin-top:10px;color:#5a4645;font-size:15.5px}
+
+/* Final */
+.final{background:linear-gradient(180deg,var(--creme2),#FFD9C8);text-align:center;padding:60px 0 40px}
+.final h2{font-size:clamp(26px,4.5vw,38px);margin-bottom:14px}
+.final p{max-width:640px;margin:0 auto 24px;font-size:17px;color:#4a3a39}
+.timer-final{margin-bottom:22px}
+
+footer{background:var(--texto);color:#d9c8c6;text-align:center;padding:26px 20px;font-size:13.5px}
+footer a{color:#f2a896}
+
+/* Rodapé sticky CTA mobile */
+.sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #f0d8d0;padding:10px 16px;z-index:99;box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+.sticky-cta a{display:block;text-align:center;text-decoration:none;background:linear-gradient(180deg,#4CAF50,#2E7D32);color:#fff;font-family:'Baloo 2',cursive;font-weight:800;font-size:18px;border-radius:12px;padding:13px;box-shadow:0 5px 0 #1b4a1e}
+@media(max-width:768px){.sticky-cta{display:block}body{padding-bottom:80px}.depo{padding:20px}}
+</style>
+</head>
+<body>
+
+<div class="barra-urgencia">⏰ OFERTA RELÂMPAGO: <span>hoje o método sai de R$97 por apenas R$17,90</span> — pode encerrar a qualquer momento!</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="selo">💛 PARA MÃES DE BEBÊS DE 1 A 2 ANOS QUE NÃO COMEM</div>
+    <h1>Seu filho virou a cabeça para o prato de novo <em>hoje</em>?</h1>
+    <p class="sub">Descubra o método que já ajudou milhares de mães a transformar bebês esquisitões em crianças que comem felizes — <strong>mesmo que hoje ele recuse até a fruta que mais gosta.</strong></p>
+    <img class="hero-img" src="img/hero-bebe-comendo.png" alt="Bebê comendo feliz legumes coloridos">
+
+    <div class="timer-box">
+      <div class="timer-label">⚠️ A OFERTA DE R$17,90 EXPIRA EM:</div>
+      <div class="timer" id="timer">
+        <div class="bloco"><span class="num" id="h">00</span><span class="rot">horas</span></div>
+        <div class="bloco"><span class="num" id="m">00</span><span class="rot">min</span></div>
+        <div class="bloco"><span class="num" id="s">00</span><span class="rot">seg</span></div>
+      </div>
+    </div>
+
+    <a class="cta" href="https://pay.hotmart.com/Q107078963Y?checkoutMode=10" target="_blank" rel="noopener">
+      QUERO MEU FILHO COMENDO AGORA 👉
+      <small>Garantia de 7 dias • Acesso imediato</small>
+    </a>
+    <p class="secure">🔒 Pagamento 100% seguro pela Hotmart • Acesso liberado na hora</p>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="container">
+    <h2 class="titulo">Se você se identifica com isso, <em>esta página foi feita para você</em></h2>
+    <p class="subtitulo">Você não está sozinha — e a culpa <strong>não é sua</strong>.</p>
+
+    <div class="card">
+      <p>Você já viveu isso: passou <strong>40 minutos na cozinha</strong>, fez a papinha "perfeita", esperou o rostinho de alegria do seu bebê... e ele <strong>cuspiu tudo</strong>. De novo.</p>
+      <p>E então vem aquela voz na cabeça: <em>"Será que meu filho está se alimentando direito? Será que eu sou uma mãe ruim?"</em></p>
+      <p>Calma. <strong>Você não é uma mãe ruim.</strong> Simplesmente <strong>ninguém nunca te ensinou</strong> como se alimenta uma criança de 1 a 2 anos.</p>
+    </div>
+    <img src="img/bebe-recusando.png" alt="Bebê recusando a comida na cadeirinha" style="max-width:620px;margin:0 auto">
+    <p style="text-align:center;margin-top:18px;font-size:16px;color:#5a4645"><strong>Cada refeição virou uma batalha</strong>, a mamadeira virou muleta e a mesa virou campo de guerra. E o medo de falta de nutrientes tira o seu sono... <strong>toda noite</strong>.</p>
+  </div>
+</section>
+
+<!-- SOLUÇÃO -->
+<section class="solucao">
+  <div class="container">
+    <h2 class="titulo">Apresento o <em>Método Bebê à Mesa</em> 🍓</h2>
+    <p class="subtitulo">O guia completo de alimentação para bebês de 1 a 2 anos, criado para mães reais, sem tempo sobrando — que querem ver o filho comer bem <strong>a partir de hoje</strong>.</p>
+    <img class="mockup" src="img/ebook-mockup.png" alt="Mockup do método Bebê à Mesa em tablet e celular">
+
+    <div class="itens">
+      <div class="item"><div class="check">✓</div><div><h4>Receitas práticas aprovadas por bebês</h4><p>Testadas na vida real, por mães de verdade — não em laboratório. Pratos rápidos, coloridos e irresistíveis até para os mais teimosos.</p></div></div>
+      <div class="item"><div class="check">✓</div><div><h4>Cardápio semanal pronto para executar</h4><p>Você não precisa pensar em nada: é só seguir o passo a passo do dia, do café da manhã ao jantar.</p></div></div>
+      <div class="item"><div class="check">✓</div><div><h4>Técnicas para os alimentos "proibidos"</h4><p>O brócolis, a cenoura, a fruta que ele hoje cuspe — você vai aprender exatamente como apresentar para ele aceitar com prazer.</p></div></div>
+      <div class="item"><div class="check">✓</div><div><h4>Adeus mamadeira sem choro e sem drama</h4><p>O plano gentle para sair da mamadeira com calma, preservando o vínculo com seu bebê.</p></div></div>
+      <div class="item"><div class="check">✓</div><div><h4>Rotina de refeições que funciona</h4><p>Horários, porções e estratégias para a vida corrida de mãe — sem culpa e sem perfeição impossível.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="beneficios">
+  <div class="container">
+    <h2 class="titulo">Imagine como vai ser <em>depois</em> ✨</h2>
+    <p class="subtitulo">É isso que acontece na vida de quem aplica o método Bebê à Mesa:</p>
+    <div class="grid">
+      <div class="b-card"><div class="ico">😄</div><h4>Refeições sem guerra</h4><p>Calma, risadas e mesa leve em vez de choros e perseguição com a colher.</p></div>
+      <div class="b-card"><div class="ico">🥦</div><h4>Bebê comendo sozinho</h4><p>Independência à mesa — aquela cena que enche seu coração de orgulho.</p></div>
+      <div class="b-card"><div class="ico">🧘‍♀️</div><h4>Mãe sem ansiedade</h4><p>Você sai da cozinha tranquila, sabendo que ele está realmente alimentado.</p></div>
+      <div class="b-card"><div class="ico">😴</div><h4>Noites melhores</h4><p>Bebê alimentado direito dorme melhor — e você finalmente descansa também.</p></div>
+    </div>
+    <img src="img/prato-colorido.png" alt="Prato de bebê cheio de frutas e legumes coloridos" style="max-width:480px;margin:36px auto 0;border-radius:20px;box-shadow:0 14px 34px rgba(160,90,80,.18)">
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section class="prova">
+  <div class="container">
+    <h2 class="titulo">O que as mães estão <em>falando</em> 💬</h2>
+    <div class="depo">
+      <div class="estrelas">★★★★★</div>
+      <p>"Meu Pedro cuspiu comida durante 5 meses. Na primeira semana com o cardápio do Bebê à Mesa, ele pegou a cenoura sozinho pela primeira vez. Eu chorei (de alegria!). Valeu cada centavo."</p>
+      <div class="nome">— Camila R., mãe do Pedro (1 ano e 4 meses)</div>
+    </div>
+    <div class="depo">
+      <div class="estrelas">★★★★★</div>
+      <p>"Achava que era falha minha. Descobri que só faltava o método certo. As receitas são rápidas — faço antes de sair para o trabalho — e a Sofia adora. A mamadeira saiu sem um choro."</p>
+      <div class="nome">— Fernanda L., mãe da Sofia (1 ano e 8 meses)</div>
+    </div>
+    <div class="depo">
+      <div class="estrelas">★★★★★</div>
+      <p>"Por R$17,90 eu resolvi um problema que me angustiava todo dia. Na hora que comprei já estava com o cardápio na mão. Recomendo de olhos fechados para toda mãe."</p>
+      <div class="nome">— Juliana M., mãe do Miguel (1 ano e 2 meses)</div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta">
+  <div class="container">
+    <h2 class="titulo">Tudo isso por <em>menos que um lanche de fast food</em> 🍟</h2>
+    <p class="subtitulo">Um combo de hambúrguer custa mais que isso. Por menos de R$18 você resolve o problema que tira seu sono há meses — e ainda leva 3 bônus:</p>
+
+    <div class="preco-box">
+      <div class="bonus-tag">🎁 HOJE VOCÊ LEVA + 3 BÔNUS GRÁTIS</div>
+      <p style="font-size:16px;font-weight:700">📅 Bônus 1 — Cardápio de 4 semanas pronto <span style="color:#999;text-decoration:line-through;font-weight:600">(R$47)</span><br>
+      🍼 Bônus 2 — Guia "Adeus Mamadeira Sem Drama" <span style="color:#999;text-decoration:line-through;font-weight:600">(R$37)</span><br>
+      🥗 Bônus 3 — Tabela de nutrientes da infância <span style="color:#999;text-decoration:line-through;font-weight:600">(R$27)</span></p>
+      <p class="valor-total">Valor total separado: <b>R$ 208,00</b></p>
+      <p class="de-vendor">De R$ 97,00</p>
+      <p class="preco-agora"><small>R$</small>17,90</p>
+      <p class="parcela">💳 Ou 3x de R$ 5,97 — praticamente de graça</p>
+      <a class="cta" href="https://pay.hotmart.com/Q107078963Y?checkoutMode=10" target="_blank" rel="noopener">
+        GARANTIR AGORA POR R$17,90 🛒
+        <small>Acesso imediato após a compra</small>
+      </a>
+      <p class="secure">🔒 Checkout 100% seguro na Hotmart • Cartão, Pix ou Boleto</p>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia">
+  <div class="container">
+    <div class="selo"><span class="n">7</span>Dias</div>
+    <h2 class="titulo">Garantia incondicional de <em>7 dias</em></h2>
+    <p>Entre, aplique o cardápio e veja o seu filho comer. Se em 7 dias você não sentir que valeu cada centavo, é só pedir a devolução — você recebe <strong>100% do seu dinheiro de volta</strong>, sem burocracia e sem perguntas. <strong>O risco é todo nosso.</strong></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <h2 class="titulo">Dúvidas <em>frequentes</em></h2>
+    <div class="q"><details><summary>Recebo o material na hora?</summary><p>Sim! Após a confirmação do pagamento você recebe o acesso imediatamente por e-mail, direto da Hotmart. No Pix e cartão, é instantâneo.</p></details></div>
+    <div class="q"><details><summary>Funciona para o meu bebê que recusou tudo até agora?</summary><p>Sim. O método foi criado exatamente para bebês seletivos de 1 a 2 anos. As técnicas de apresentação e o cardápio progressivo foram pensados para transformar recusa em aceitação — muitas mães veem resultados já na primeira semana.</p></details></div>
+    <div class="q"><details><summary>Preciso saber cozinhar?</summary><p>Não. As receitas são simples, rápidas e feitas com ingredientes comuns de qualquer feira ou mercado.</p></details></div>
+    <div class="q"><details><summary>É um produto físico ou digital?</summary><p>É 100% digital: você acessa pelo celular, tablet ou computador, onde e quando quiser — perfeito para consultar durante as refeições.</p></details></div>
+    <div class="q"><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia total. Se não amar, devolvemos 100% do valor, sem perguntas.</p></details></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="container">
+    <h2>Sua filha merece comer bem. <em>Você merece paz na hora da refeição.</em> 💛</h2>
+    <p>Cada dia sem ação é mais um dia de guerra na mesa — e o preço de R$17,90 pode sair do ar a qualquer momento.</p>
+    <div class="timer-box timer-final">
+      <div class="timer-label">⏰ ESSA CONDIÇÃO EXPIRA EM:</div>
+      <div class="timer">
+        <div class="bloco"><span class="num" id="h2">00</span><span class="rot">horas</span></div>
+        <div class="bloco"><span class="num" id="m2">00</span><span class="rot">min</span></div>
+        <div class="bloco"><span class="num" id="s2">00</span><span class="rot">seg</span></div>
+      </div>
+    </div>
+    <a class="cta" href="https://pay.hotmart.com/Q107078963Y?checkoutMode=10" target="_blank" rel="noopener">
+      SIM! QUERO O MÉTODO POR R$17,90 🚀
+      <small>Garantia de 7 dias • Pagamento seguro</small>
+    </a>
+    <img src="img/mae-bebe-refeicao.png" alt="Mãe e bebê felizes na mesa" style="max-width:560px;margin:32px auto 0;border-radius:20px;box-shadow:0 16px 40px rgba(160,90,80,.18)">
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bebê à Mesa. Todos os direitos reservados. Este produto não substitui acompanhamento pediátrico ou nutricional individualizado.</p>
+</footer>
+
+<div class="sticky-cta">
+  <a href="https://pay.hotmart.com/Q107078963Y?checkoutMode=10" target="_blank" rel="noopener">🛒 GARANTIR POR R$17,90 (só hoje)</a>
+</div>
+
+<script>
+// Timer regressivo de urgência: sempre zera em ~2h a partir do primeiro acesso (persistente por sessão)
+(function(){
+  var DUR = 2*60*60*1000;
+  var chave = 'bam_expira';
+  var expira = localStorage.getItem(chave);
+  if(!expira){ expira = Date.now()+DUR; localStorage.setItem(chave, expira); }
+  expira = parseInt(expira);
+  function pad(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var d = expira - Date.now();
+    if(d<=0){ d=0; }
+    var h=Math.floor(d/3600000), m=Math.floor(d%3600000/60000), s=Math.floor(d%60000/1000);
+    document.getElementById('h').textContent=pad(h);
+    document.getElementById('m').textContent=pad(m);
+    document.getElementById('s').textContent=pad(s);
+    var e2=document.getElementById('h2');
+    if(e2){
+      document.getElementById('h2').textContent=pad(h);
+      document.getElementById('m2').textContent=pad(m);
+      document.getElementById('s2').textContent=pad(s);
+    }
+    if(d>0) requestAnimationFrame(function(){setTimeout(tick,1000)});
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
